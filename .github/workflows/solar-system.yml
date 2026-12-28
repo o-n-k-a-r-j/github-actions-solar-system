@@ -11,10 +11,11 @@ env:
   MONGO_USERNAME: superuser
   MONGO_PASSWORD: ${{ secrets.MONGO_PASSWORD }}
 
-permissions:
-      packages: write
+
   
 jobs:
+    permissions:
+      packages: write
     unit-testing:
         name: Unit Testing
         runs-on: ubuntu-latest
